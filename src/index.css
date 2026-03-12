@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+/* * {
+    box-sizing: border-box;
+} */
+
+a {
+    font-weight: 500;
+    text-decoration: inherit;
+}
+
+h1 {
+    font-size: 3.2em;
+    line-height: 1.1;
+}
+
+ul a.active {
+    color: rgb(42, 34, 197);
+}
